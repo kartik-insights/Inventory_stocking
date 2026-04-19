@@ -3,6 +3,7 @@
 # 📦 Are You Over-Stocking or Under-Stocking? The Data Might Surprise You
 
 ---
+<img width="697" height="390" alt="image" src="https://github.com/user-attachments/assets/65bb8264-a624-4c5c-bc12-889a95a59e8b" />
 
 ## 🚀 Overview
 
